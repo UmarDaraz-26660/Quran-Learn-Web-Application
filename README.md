@@ -1,47 +1,51 @@
-# Slope Stability Analysis — ML Prediction System
+# Quran Learn — Learning Management System
 
-A machine-learning-based slope stability prediction system that estimates the Factor of Safety (FoS) of a slope, classifies its risk level and supports sensitivity analysis for geotechnical and civil engineering assessment.
-
-Live frontend: https://slope-stability-analysis-frontend.vercel.app
+A role-based Quran learning management system that connects students and teachers for structured online Quran education, with separate access and workflows for each user role.
 
 ## Features
 
-- Factor of Safety (FoS) estimation from slope and soil parameters
-- Risk classification based on the predicted stability
-- Sensitivity analysis to see how individual parameters affect the result
-- Trained machine-learning model served through a Flask API
+- Role-based access control for administrators, teachers and students
+- Student and teacher management
+- Course and class organisation for online Quran lessons
+- Secure authentication with JWT
+- Responsive dashboard interface built with React and Tailwind CSS
 
 ## Tech Stack
 
 | Layer | Technologies |
 |---|---|
-| Backend / API | Python, Flask |
-| Machine Learning | Trained model (`slope_model.pkl`) |
-| Deployment | Railway / Render (API), Vercel (frontend) |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
+| Backend | Node.js, Express |
+| Database | MySQL |
+| Authentication | JWT |
 
 ## Project Structure
 
 ```
-SLOPE-STABILITY-ANALYSIS/
-├── app.py             # Flask application entry point
-├── Backend.py         # Prediction logic
-├── slope_model.pkl    # Trained machine-learning model
-├── requirements.txt   # Python dependencies
-└── Procfile           # Deployment process definition
+Quran-Learn-Web-Application/
+├── Backend/    # Express API and database logic
+└── Frontend/   # React + TypeScript application
 ```
 
 ## Getting Started
 
+### Frontend
+
 ```bash
-pip install -r requirements.txt
-python app.py
+cd Frontend
+npm install
+npm run dev
 ```
 
-The API then serves predictions to the frontend application.
+### Backend
 
-## Related Repository
+```bash
+cd Backend
+npm install
+npm start
+```
 
-Frontend: https://github.com/UmarDaraz-26660/SLOPE-STABILITY-ANALYSIS-Frontend
+Configure your environment variables (MySQL connection and JWT secret) before starting the backend. A database schema file is included in the Frontend folder.
 
 ## Author
 
